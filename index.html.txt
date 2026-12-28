@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🤖 AI Interview Preparation</h1>
+    <p>Practice smarter. Prepare better. Get hired!</p>
+</header>
+
+<div class="container">
+
+    <section class="welcome">
+        <h2>Welcome to Your Interview Preparation Platform</h2>
+        <p>Improve your interview skills with practice questions and sample answers.</p>
+    </section>
+
+    <section class="settings">
+        <h2>Choose Interview Category</h2>
+
+        <select id="category">
+            <option value="technical">Technical Interview</option>
+            <option value="hr">HR Interview</option>
+            <option value="coding">Coding Interview</option>
+        </select>
+
+        <button onclick="startInterview()">Start Interview 🚀</button>
+    </section>
+
+    <section class="interview" id="interview">
+        <div class="top-info">
+            <span id="questionNumber">Question 1</span>
+            <span id="timer">Time: 00:00</span>
+        </div>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="question">Your question will appear here</h2>
+
+        <textarea id="answer"
+            placeholder="Type your answer here..."></textarea>
+
+        <div class="actions">
+            <button onclick="showAnswer()">View Sample Answer</button>
+            <button onclick="submitAnswer()">Submit Answer</button>
+        </div>
+
+        <div id="sampleAnswer"></div>
+
+        <button class="next-btn" id="nextButton"
+            onclick="nextQuestion()" disabled>
+            Next Question →
+        </button>
+    </section>
+
+    <section class="result" id="result">
+        <h2>🎉 Interview Practice Completed!</h2>
+        <h3 id="finalScore"></h3>
+        <p id="feedback"></p>
+        <button onclick="restartInterview()">Practice Again</button>
+    </section>
+
+</div>
+
+<footer>
+    <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
